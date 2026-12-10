@@ -43,7 +43,7 @@
 ### דרך האפליקציה של Claude (הכי פשוט)
 
 1. פותחים את אפליקציית Claude ונכנסים ל־**Customize** ואז **Plugins**.
-2. בוחרים **Add marketplace** ומדביקים: `eliranpv11/kinetic-motion-graphics`
+2. בוחרים **Add marketplace** ומדביקים: `Skills-Plugins/kinetic-motion-graphics`
 3. מתקינים את **kinetic-motion-graphics** מהרשימה.
 4. סוגרים ופותחים מחדש את האפליקציה.
 
@@ -54,7 +54,7 @@
 <div dir="ltr" align="left">
 
 ```
-/plugin marketplace add eliranpv11/kinetic-motion-graphics
+/plugin marketplace add Skills-Plugins/kinetic-motion-graphics
 /plugin install kinetic-motion-graphics@eliran-video-tools
 ```
 
@@ -182,7 +182,7 @@ Built for Hebrew first: the skill includes a tested Hebrew pronunciation lexicon
 ### Claude Code (CLI or desktop app)
 
 ```
-/plugin marketplace add eliranpv11/kinetic-motion-graphics
+/plugin marketplace add Skills-Plugins/kinetic-motion-graphics
 /plugin install kinetic-motion-graphics@eliran-video-tools
 ```
 
@@ -190,7 +190,7 @@ Restart Claude Code after installing. To update later, run `claude plugin market
 
 ### From a phone
 
-The plugin can be added to your account from the Claude mobile app (Customize, then Plugins, then Add marketplace, `eliranpv11/kinetic-motion-graphics`). Rendering a video needs Node.js, ffmpeg and Python on a computer, so the practical way to use it from a phone is [Remote Control](https://code.claude.com/docs/en/remote-control.md): start Claude Code on your computer with the plugin installed, and continue that session from the phone. Cloud sessions do not install plugins from GitHub automatically, and ffmpeg and Remotion are not confirmed to run there.
+The plugin can be added to your account from the Claude mobile app (Customize, then Plugins, then Add marketplace, `Skills-Plugins/kinetic-motion-graphics`). Rendering a video needs Node.js, ffmpeg and Python on a computer, so the practical way to use it from a phone is [Remote Control](https://code.claude.com/docs/en/remote-control.md): start Claude Code on your computer with the plugin installed, and continue that session from the phone. Cloud sessions do not install plugins from GitHub automatically, and ffmpeg and Remotion are not confirmed to run there.
 
 ### Skill only (no plugin)
 
