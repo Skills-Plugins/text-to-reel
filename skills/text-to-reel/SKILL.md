@@ -1,9 +1,9 @@
 ---
-name: kinetic-motion-graphics
+name: text-to-reel
 description: Turn any text the user gives (a script, an idea, an article, a post, notes) into a finished studio-grade motion-graphics video, rendered in code with Remotion. The agent reads the text, writes a spoken script with a real hook, voices it in natural, correctly pronounced Hebrew or English at the lowest TTS cost, and builds kinetic typography where every word lands on the spoken word and every claim is shown as a visual metaphor, with music and sound effects. Use this skill whenever the user hands over text and wants a video from it, or asks for an animated explainer, a faceless short (Reels, TikTok, Shorts), a voiceover promo, animated captions, a "text-on-screen" video or a motion-graphics ad, even if they never say "Remotion" or "kinetic typography". Not for live-action or AI-generated footage (camera, actors, video models).
 ---
 
-# Kinetic Motion Graphics
+# Text to Reel
 
 **Text in, video out.** The user pastes text. You read it, find the one thing it is trying to say, and deliver a finished vertical video: a hook that stops the scroll, a natural human voice, and motion graphics where every word lands on its sound and every claim happens on screen. The look comes from the meaning of the text, not from a fixed template.
 
@@ -57,7 +57,7 @@ Mention that the first render downloads a browser (about 120 MB) and the first t
 
 **Choose the voice once.** If the account has the user's own cloned voice, recommend it. Otherwise list a few voices that suit the language and tone and recommend one; for Hebrew, prefer a voice tagged Hebrew or a multilingual one and expect the pronunciation lexicon to need a probe for that voice. Record the voice ID in `record.md`.
 
-**Project folder.** Default: a new folder `kinetic-videos/<short-slug>` inside the current working folder; say where it is. Copy the template there (see "The template and kit") and run `npm install` once per project. The project keeps its own `record.md` and `audio/glossary.md` (pronunciations verified for this voice); read them first when continuing a project.
+**Project folder.** Default: a new folder `reels/<short-slug>` inside the current working folder; say where it is. Copy the template there (see "The template and kit") and run `npm install` once per project. The project keeps its own `record.md` and `audio/glossary.md` (pronunciations verified for this voice); read them first when continuing a project.
 
 **Intake: one round of questions**, only for what the text and the defaults do not answer, each with a default:
 1. Platform and length (default: Reels/TikTok/Shorts, vertical, about 35 s).

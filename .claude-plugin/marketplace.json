@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Video production plugins for Claude Code.",
-    "version": "1.3.0"
+    "version": "2.0.0"
   },
   "plugins": [
     {
-      "name": "kinetic-motion-graphics",
+      "name": "text-to-reel",
       "source": "./",
       "description": "Text in, video out: studio-grade Remotion motion-graphics videos with Hebrew/English voiceover, word-synced kinetic typography, music and SFX.",
-      "version": "1.3.0",
+      "version": "2.0.0",
       "category": "media"
     }
   ]

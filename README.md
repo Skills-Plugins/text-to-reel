@@ -1,6 +1,6 @@
 <div dir="rtl" align="right">
 
-# 🎬 Kinetic Motion Graphics: מטקסט לסרטון, בעזרת Claude
+# 🎬 Text to Reel: מטקסט לסרטון, בעזרת Claude
 
 **מדביקים טקסט, ומקבלים סרטון אנכי מוכן לרילס, טיקטוק ושורטס.**
 
@@ -43,8 +43,8 @@
 ### דרך האפליקציה של Claude (הכי פשוט)
 
 1. פותחים את אפליקציית Claude ונכנסים ל־**Customize** ואז **Plugins**.
-2. בוחרים **Add marketplace** ומדביקים: `Skills-Plugins/kinetic-motion-graphics`
-3. מתקינים את **kinetic-motion-graphics** מהרשימה.
+2. בוחרים **Add marketplace** ומדביקים: `Skills-Plugins/text-to-reel`
+3. מתקינים את **text-to-reel** מהרשימה.
 4. סוגרים ופותחים מחדש את האפליקציה.
 
 ### דרך הטרמינל
@@ -54,8 +54,8 @@
 <div dir="ltr" align="left">
 
 ```
-/plugin marketplace add Skills-Plugins/kinetic-motion-graphics
-/plugin install kinetic-motion-graphics@eliran-video-tools
+/plugin marketplace add Skills-Plugins/text-to-reel
+/plugin install text-to-reel@eliran-video-tools
 ```
 
 </div>
@@ -68,7 +68,7 @@
 
 ```
 claude plugin marketplace update eliran-video-tools
-claude plugin update kinetic-motion-graphics@eliran-video-tools
+claude plugin update text-to-reel@eliran-video-tools
 ```
 
 </div>
@@ -88,7 +88,7 @@ claude plugin update kinetic-motion-graphics@eliran-video-tools
 <div dir="ltr" align="left">
 
 ```
-/kinetic-video הטקסט שלכם כאן
+/text-to-reel הטקסט שלכם כאן
 ```
 
 </div>
@@ -163,7 +163,7 @@ Claude בוחר סגנון שמתאים לנושא, או שאתם מבקשים �
 
 ## 🤝 רוצים לעזור?
 
-הכי עוזר: מילים בעברית שההקראה מבטאת לא נכון. פתחו Issue או Pull Request עם המילה, הכתיב שעבד, הכתיב שנכשל ואיך זה נשמע (פרטים בסעיף 2 של `skills/kinetic-motion-graphics/references/hebrew-pronunciation.md`).
+הכי עוזר: מילים בעברית שההקראה מבטאת לא נכון. פתחו Issue או Pull Request עם המילה, הכתיב שעבד, הכתיב שנכשל ואיך זה נשמע (פרטים בסעיף 2 של `skills/text-to-reel/references/hebrew-pronunciation.md`).
 
 רישיון MIT: מותר להשתמש, לשנות ולשתף. ראו [LICENSE](LICENSE).
 
@@ -171,7 +171,7 @@ Claude בוחר סגנון שמתאים לנושא, או שאתם מבקשים �
 
 ---
 
-# Kinetic Motion Graphics, a Claude Code plugin (English)
+# Text to Reel, a Claude Code plugin (English)
 
 **Text in, video out.** Paste any text (a script, an idea, an article, a post) and Claude delivers a finished vertical (1080x1920) motion-graphics video: a scroll-stopping hook, a natural Hebrew or English voiceover, kinetic typography where every word lands on its spoken word, visual metaphors for every claim, music and sound effects. Rendered in code with [Remotion](https://www.remotion.dev).
 
@@ -182,24 +182,24 @@ Built for Hebrew first: the skill includes a tested Hebrew pronunciation lexicon
 ### Claude Code (CLI or desktop app)
 
 ```
-/plugin marketplace add Skills-Plugins/kinetic-motion-graphics
-/plugin install kinetic-motion-graphics@eliran-video-tools
+/plugin marketplace add Skills-Plugins/text-to-reel
+/plugin install text-to-reel@eliran-video-tools
 ```
 
-Restart Claude Code after installing. To update later, run `claude plugin marketplace update eliran-video-tools` and `claude plugin update kinetic-motion-graphics@eliran-video-tools` in a terminal, then restart. If you installed by uploading a ZIP in the Claude app (GitHub: Code, then Download ZIP), download a fresh ZIP and upload it the same way.
+Restart Claude Code after installing. To update later, run `claude plugin marketplace update eliran-video-tools` and `claude plugin update text-to-reel@eliran-video-tools` in a terminal, then restart. If you installed by uploading a ZIP in the Claude app (GitHub: Code, then Download ZIP), download a fresh ZIP and upload it the same way.
 
 ### From a phone
 
-The plugin can be added to your account from the Claude mobile app (Customize, then Plugins, then Add marketplace, `Skills-Plugins/kinetic-motion-graphics`). Rendering a video needs Node.js, ffmpeg and Python on a computer, so the practical way to use it from a phone is [Remote Control](https://code.claude.com/docs/en/remote-control.md): start Claude Code on your computer with the plugin installed, and continue that session from the phone. Cloud sessions do not install plugins from GitHub automatically, and ffmpeg and Remotion are not confirmed to run there.
+The plugin can be added to your account from the Claude mobile app (Customize, then Plugins, then Add marketplace, `Skills-Plugins/text-to-reel`). Rendering a video needs Node.js, ffmpeg and Python on a computer, so the practical way to use it from a phone is [Remote Control](https://code.claude.com/docs/en/remote-control.md): start Claude Code on your computer with the plugin installed, and continue that session from the phone. Cloud sessions do not install plugins from GitHub automatically, and ffmpeg and Remotion are not confirmed to run there.
 
 ### Skill only (no plugin)
 
-Copy the folder `skills/kinetic-motion-graphics` into `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`). Remove any older copy first so Claude does not see two versions.
+Copy the folder `skills/text-to-reel` into `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`). Remove any older copy first so Claude does not see two versions.
 
 ## Use
 
 - Hand Claude a text and ask for a video; the skill triggers on its own.
-- Or run `/kinetic-video <your text>`.
+- Or run `/text-to-reel <your text>`.
 
 Claude writes the script, asks for your approval, runs a cheap pronunciation probe, generates the voice once, picks a style world, then builds and renders the video, and reports each check with its evidence.
 
@@ -218,8 +218,8 @@ You do not have to install these yourself first: on the first run the skill runs
 
 ```
 .claude-plugin/    plugin.json, marketplace.json
-commands/          /kinetic-video
-skills/kinetic-motion-graphics/
+commands/          /text-to-reel
+skills/text-to-reel/
   SKILL.md         the 8-step pipeline, approval gates, cost rules
   references/      design system, style worlds, Hebrew writing, pronunciation, voice, timing, hooks and sound, metaphors
   scripts/         check_env.py, tts_elevenlabs.py, word_timings.py, retime.py, pitch_report.py, make_sfx.py
@@ -228,7 +228,7 @@ skills/kinetic-motion-graphics/
 
 ## Contributing
 
-Pronunciation findings are the most valuable contribution: open an issue or a pull request with the word, the input that worked, the input that failed, and how it sounded (see section 2 of `skills/kinetic-motion-graphics/references/hebrew-pronunciation.md`).
+Pronunciation findings are the most valuable contribution: open an issue or a pull request with the word, the input that worked, the input that failed, and how it sounded (see section 2 of `skills/text-to-reel/references/hebrew-pronunciation.md`).
 
 ## License
 

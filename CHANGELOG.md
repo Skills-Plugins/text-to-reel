@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.0
+- Renamed from Kinetic Motion Graphics to Text to Reel: the plugin and skill are now `text-to-reel`, the command is `/text-to-reel`, and new projects go to `reels/<short-slug>`. The repository moved to `Skills-Plugins/text-to-reel`.
+- If you installed the old name, uninstall `kinetic-motion-graphics@eliran-video-tools` and install `text-to-reel@eliran-video-tools`.
+
 ## 1.3.0
 - Step 0, setup and intake: the agent checks the computer with `scripts/check_env.py` (finds Node installed by fnm/nvm but missing from PATH), explains each missing tool in plain words and offers the install command for the OS, sets up voice access, picks a project folder, and asks one round of questions with defaults.
 - `scripts/tts_elevenlabs.py`: quota, voices, models, cost and voice generation through the ElevenLabs API for agents without a connector. The key stays in an environment variable.
